@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "/hmtl/index.html",
+      "permanent": false
+    }
+  ]
+}
